@@ -2,9 +2,6 @@
 
 A Cisco Packet Tracer project that models a multi-department university campus using a hierarchical LAN design, VLAN segmentation, dual multilayer core switches, first-hop redundancy, dynamic routing, EtherChannel, wireless access, and an ASA firewall edge.
 
-> **This repository intentionally contains only two files:**
-> - `SCN.pkt` — the Cisco Packet Tracer project.
-> - `README.md` — this project guide and technical overview.
 
 ## 1. Project overview
 
